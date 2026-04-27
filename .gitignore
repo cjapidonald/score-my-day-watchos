@@ -1,0 +1,18 @@
+# Xcode
+build/
+Build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# CocoaPods / SPM (not currently used but in case)
+Pods/
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
